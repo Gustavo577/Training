@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element db_object_id="04b0836f93d43210da4331697bba1034" label="Schedule" max_length="40" name="x_1519575_traini_2_schedule" type="collection">
-        <element label="Instructor" max_length="32" name="instructor" reference="sys_user" reference_qual="x_1519575_traini_2_is_instructor=true^EQ" reference_qual_condition="x_1519575_traini_2_is_instructor=true^EQ" type="reference"/>
+        <element label="Instructor" mandatory="true" max_length="32" name="instructor" reference="sys_user" reference_qual="x_1519575_traini_2_is_instructor=true^EQ" reference_qual_condition="x_1519575_traini_2_is_instructor=true^EQ" type="reference"/>
         <element default="10" label="Slot" max_length="40" name="slot" type="integer"/>
         <element choice="1" label="Status" max_length="40" name="status" type="choice">
             <choice>
@@ -9,8 +9,8 @@
                 <element inactive_on_update="false" label="Draft" sequence="0" value="draft"/>
             </choice>
         </element>
-        <element label="Course" max_length="32" name="course" reference="x_1519575_traini_2_courses" type="reference"/>
-        <element label="Training date" max_length="40" name="training_date" type="glide_date"/>
+        <element label="Course" mandatory="true" max_length="32" name="course" reference="x_1519575_traini_2_courses" type="reference"/>
+        <element label="Training date" mandatory="true" max_length="40" name="training_date" type="glide_date"/>
         <index name="index">
             <element name="course"/>
         </index>
