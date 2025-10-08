@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_1519575_traini_2.ClassSchedulingUtils</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>ClassSchedulingUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var ClassSchedulingUtils = Class.create();
+ClassSchedulingUtils.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    hasDuplicate: function() {
+        var training_data = this.getParameter("sysparm_training_date");
+        var course_id = this.getParameter("sysparm_course_id");
+
+        var actual_date = GlideDate();
+        var obj = {};
+
+        if (training_data < actual_date) {
+            obj.retroative = true;
+            obj.duplicate = false;
+
+            return JSON.stringify(obj);
+        } else {
+
+            var grSchedule = new GlideRecord("x_1519575_traini_2_schedule");
+            grSchedule.addEncodedQuery("training_dateON" + training_data + "@javascript:gs.dateGenerate('" + training_data + "','start')@javascript:gs.dateGenerate('" + training_data + "','end')^course=" + course_id);
+            grSchedule.query();
+
+            if (grSchedule.next()) {
+                obj.retroative = false;
+                obj.duplicate = true;
+
+                return JSON.stringify(obj);
+            } else {
+                return false;
+            }
+        }
+        return false;
+    }
+
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-07 13:13:14</sys_created_on>
+        <sys_id>d80bb7779310b210da4331697bba108d</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name>ClassSchedulingUtils</sys_name>
+        <sys_package display_value="Training Gustavo" source="x_1519575_traini_2">0be776efc398ba1053f8f8ddd40131f1</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
+        <sys_update_name>sys_script_include_d80bb7779310b210da4331697bba108d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 03:19:27</sys_updated_on>
+    </sys_script_include>
+</record_update>

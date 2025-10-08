@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1346872793183210da4331697bba108f" extends="task" label="Enrollment" max_length="40" name="x_1519575_traini_2_enrollment" type="collection">
+        <element label="Enrollment date" max_length="40" name="enrollment_date" type="glide_date_time"/>
+        <element label="User" max_length="32" name="user" reference="sys_user" type="reference"/>
+        <element label="Manager" max_length="32" name="manager" reference="sys_user" type="reference"/>
+        <element label="Approval date" max_length="40" name="approval_date" type="glide_date_time"/>
+        <element label="Training Agenda" max_length="32" name="training_agenda" reference="x_1519575_traini_2_schedule" type="reference"/>
+        <element label="Approved by" max_length="32" name="approved_by" reference="sys_user" type="reference"/>
+    </element>
+</database>

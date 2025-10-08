@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>training_date</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Verify Duplicate schedule date</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    if(newValue == oldValue) {
+		return;
+	}
+
+    //Type appropriate comment here, and begin script below
+    var ga = new GlideAjax('ClassSchedulingUtils'); // GetUserInfo is the script include name 
+    ga.addParam('sysparm_name', 'hasDuplicate'); // managerName is the function in the script include that we're calling 
+    ga.addParam('sysparm_training_date', g_form.getValue("training_date")); // set user to Fred Luddy 
+    ga.addParam('sysparm_course_id', g_form.getValue("course"));
+
+    /* Call GetUserInfo.managerName() with user set to Fred Luddy and use the callback function ManagerParse() to return the result when ready */
+    ga.getXMLAnswer(ResponseParse);
+
+    // callback function for returning the result from the script include
+    function ResponseParse(response) {
+        var res = JSON.parse(response);
+
+        if (res.retroative == true) {
+            g_form.addErrorMessage("It is not permitted to schedule a class on a retroactive date., please choose another date.");
+            g_form.clearValue("training_date");
+        } else if (res.duplicate == true) {
+            g_form.addErrorMessage("There is already a schedule for this course on the selected date, please choose another date.");
+            g_form.clearValue("training_date");
+        }
+    }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 02:41:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d8743a8c93acb210da4331697bba10d8</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>Verify Duplicate schedule date</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Training Gustavo" source="x_1519575_traini_2">0be776efc398ba1053f8f8ddd40131f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
+        <sys_update_name>sys_script_client_d8743a8c93acb210da4331697bba10d8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 03:24:48</sys_updated_on>
+        <table>x_1519575_traini_2_schedule</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

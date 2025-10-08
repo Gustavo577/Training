@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="x_1519575_traini_2_is_instructor" label="is instructor" language="en" table="sys_user">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>x_1519575_traini_2_is_instructor</element>
+            <help/>
+            <hint/>
+            <label>is instructor</label>
+            <language>en</language>
+            <name>sys_user</name>
+            <plural>is instructors</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-07 14:22:38</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>is instructor</sys_name>
+            <sys_package display_value="Training Gustavo" source="x_1519575_traini_2">0be776efc398ba1053f8f8ddd40131f1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
+            <sys_update_name>sys_documentation_sys_user_x_1519575_traini_2_is_instructor_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-07 14:22:38</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
