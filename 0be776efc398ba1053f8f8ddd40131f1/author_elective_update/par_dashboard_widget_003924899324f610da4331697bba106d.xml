@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">38ab269493a03610da4331697bba101b</canvas>
+        <component display_value="Image">15fe506403f8a98575b6df59008ea8f1</component>
+        <component_props>{"src":"upload_sala-de-aula-invertida-flipped-classroom.jpg","sources":[],"fit":"fill","position":"center center","width":null,"height":null,"alt":"","href":null,"configAria":"{\"link\":{}}","landmark":null,"supportRtl":false,"id":"src","value":"upload_sala-de-aula-invertida-flipped-classroom.jpg","propLabel":"Image source","noDebounce":true}</component_props>
+        <h>9</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-10 19:06:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>003924899324f610da4331697bba106d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Training Gustavo" source="x_1519575_traini_2">0be776efc398ba1053f8f8ddd40131f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
+        <sys_update_name>par_dashboard_widget_003924899324f610da4331697bba106d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 19:07:20</sys_updated_on>
+        <visualization/>
+        <w>19</w>
+        <widget_props/>
+        <x>13</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</application>
+        <file_path/>
+        <instance_id>8cf7677ffb746a141feef633beefdc29</instance_id>
+        <instance_name>dev329516</instance_name>
+        <name>par_dashboard_widget_003924899324f610da4331697bba106d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">38ab269493a03610da4331697bba101b</canvas><component display_value="Image">15fe506403f8a98575b6df59008ea8f1</component><component_props>{"src":"upload_sala-de-aula-invertida-flipped-classroom.jpg","sources":[],"fit":"fill","position":"center center","width":null,"height":null,"alt":"","href":null,"configAria":"{\"link\":{}}","landmark":null,"supportRtl":false,"id":"src","value":"upload_sala-de-aula-invertida-flipped-classroom.jpg","propLabel":"Image source","noDebounce":true}</component_props><h>9</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-10 19:06:25</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>003924899324f610da4331697bba106d</sys_id><sys_mod_count>1</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Training Gustavo" source="x_1519575_traini_2">0be776efc398ba1053f8f8ddd40131f1</sys_package><sys_policy/><sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope><sys_update_name>par_dashboard_widget_003924899324f610da4331697bba106d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-10 19:07:20</sys_updated_on><visualization/><w>19</w><widget_props/><x>13</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-663833660</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>2c2b0d5c9368f210da4331697bba10c4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-10 19:07:20</sys_created_on>
+        <sys_id>e969e04d9324f610da4331697bba10a0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199cf8540340000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 19:07:20</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>6169e04d6e24f610fe8dd178ac806da0</update_guid>
+        <update_guid_history>6169e04d6e24f610fe8dd178ac806da0:-663833660,88392489e624f61072e0e85e997cf66e:896451817</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">9599244d9324f610da4331697bba1060</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-10 19:08:08</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>1601b3d7af4c4bb394b11d9b6ab5b249</sys_id>
+        <sys_metadata>003924899324f610da4331697bba106d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Training Gustavo" source="x_1519575_traini_2">0be776efc398ba1053f8f8ddd40131f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
+        <sys_scope_delete display_value="">4420f53109764b10b53d562b9075c190</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_003924899324f610da4331697bba106d</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_003924899324f610da4331697bba106d">e969e04d9324f610da4331697bba10a0</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 19:08:08</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

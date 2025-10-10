@@ -4,7 +4,7 @@
         <acls/>
         <active>true</active>
         <annotation/>
-        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=93061000,viewActivatedIn=naturalLanguage</attributes>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=234524000,viewActivatedIn=naturalLanguage</attributes>
         <authored_on_release_version>27000</authored_on_release_version>
         <callable_by_client_api>false</callable_by_client_api>
         <category/>
@@ -15,7 +15,7 @@
         <flow_priority>MEDIUM</flow_priority>
         <generation_source/>
         <internal_name>training_life_cicle</internal_name>
-        <label_cache>[{"name":"da3ba851-4dbb-40d9-ae0e-5c57670b2fb1.approval_state","label":"3 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"8b1d25e6-d809-4d90-a81e-38387cc3f219":["condition"],"3fc71591-623e-4672-8810-d5754b15bec4":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Enrollment Record➛Opened by➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"46dc8a5f-0dd7-48f2-b5de-a65a79f17862":["approval_conditions"],"da3ba851-4dbb-40d9-ae0e-5c57670b2fb1":["approval_conditions"]}},{"name":"Created_1.current.user","label":"Trigger - Record Created➛Enrollment Record➛User","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1519575_traini_2_enrollment","column_name":"user","usedInstances":{"ff7e2c0c-0a3d-48c9-a5cb-ecc9e16e41e3":["conditions"]}},{"name":"Created_1.current.training_agenda.training_date","label":"Trigger - Record Created➛Enrollment Record➛Training Agenda➛Training date","reference":"","reference_display":"Training date","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"x_1519575_traini_2_schedule","column_name":"training_date","usedInstances":{"0f5b2349-1275-47e9-a805-88bc29899b8e":["conditions"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Enrollment Record","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"reference","base_type":"reference","usedInstances":{"26ba01ed-e88b-4747-abb2-8ac157689337":["record"],"1830f72b-c02e-4bcb-83e9-225d3f53e47d":["record"],"46dc8a5f-0dd7-48f2-b5de-a65a79f17862":["record"],"492778d1-77e7-4e20-99fb-6feae933b5ab":["record"],"8ce32716-8891-4c08-9f85-a9d16ea7ab7a":["conditions"],"d1eaf951-1165-4d99-bc89-43f65e0ff0dd":["record"],"da3ba851-4dbb-40d9-ae0e-5c57670b2fb1":["record"]},"attributes":{}},{"name":"Created_1.table_name","label":"Trigger - Record Created➛Enrollment Table","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"table_name","base_type":"table_name","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"Created_1.current.training_agenda","label":"Trigger - Record Created➛Enrollment Record➛Training Agenda","reference":"x_1519575_traini_2_schedule","reference_display":"Schedule","type":"reference","base_type":"reference","parent_table_name":"x_1519575_traini_2_enrollment","column_name":"training_agenda","usedInstances":{"ff7e2c0c-0a3d-48c9-a5cb-ecc9e16e41e3":["conditions"]}},{"name":"492778d1-77e7-4e20-99fb-6feae933b5ab.record","label":"5 - Update Record➛Enrollment Record","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"reference","base_type":"reference","usedInstances":{"3e355fcd-5167-4810-a7bf-546117045a31":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d1eaf951-1165-4d99-bc89-43f65e0ff0dd.record","label":"9 - Update Record➛Enrollment Record","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"reference","base_type":"reference","usedInstances":{"37cdd88d-3b2d-44d6-80dd-a302daeb1208":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <label_cache>[{"name":"d1eaf951-1165-4d99-bc89-43f65e0ff0dd.record","label":"9 - Update Record➛Enrollment Record","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"reference","base_type":"reference","usedInstances":{"37cdd88d-3b2d-44d6-80dd-a302daeb1208":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"492778d1-77e7-4e20-99fb-6feae933b5ab.record","label":"5 - Update Record➛Enrollment Record","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"reference","base_type":"reference","usedInstances":{"3e355fcd-5167-4810-a7bf-546117045a31":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.training_agenda","label":"Trigger - Record Created➛Enrollment Record➛Training Agenda","reference":"x_1519575_traini_2_schedule","reference_display":"Schedule","type":"reference","base_type":"reference","parent_table_name":"x_1519575_traini_2_enrollment","column_name":"training_agenda","usedInstances":{"ff7e2c0c-0a3d-48c9-a5cb-ecc9e16e41e3":["conditions"]}},{"name":"Created_1.table_name","label":"Trigger - Record Created➛Enrollment Table","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"table_name","base_type":"table_name","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"Created_1.current","label":"Trigger - Record Created➛Enrollment Record","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"reference","base_type":"reference","usedInstances":{"26ba01ed-e88b-4747-abb2-8ac157689337":["record"],"1830f72b-c02e-4bcb-83e9-225d3f53e47d":["record"],"46dc8a5f-0dd7-48f2-b5de-a65a79f17862":["record"],"492778d1-77e7-4e20-99fb-6feae933b5ab":["record"],"8ce32716-8891-4c08-9f85-a9d16ea7ab7a":["conditions"],"d1eaf951-1165-4d99-bc89-43f65e0ff0dd":["record"],"da3ba851-4dbb-40d9-ae0e-5c57670b2fb1":["record"]},"attributes":{}},{"name":"Created_1.current.training_agenda.training_date","label":"Trigger - Record Created➛Enrollment Record➛Training Agenda➛Training date","reference":"","reference_display":"Training date","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"x_1519575_traini_2_schedule","column_name":"training_date","usedInstances":{"0f5b2349-1275-47e9-a805-88bc29899b8e":["conditions"]}},{"name":"Created_1.current.user","label":"Trigger - Record Created➛Enrollment Record➛User","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1519575_traini_2_enrollment","column_name":"user","usedInstances":{"ff7e2c0c-0a3d-48c9-a5cb-ecc9e16e41e3":["conditions"]}},{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Enrollment Record➛Opened by➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"46dc8a5f-0dd7-48f2-b5de-a65a79f17862":["approval_conditions"]}},{"name":"da3ba851-4dbb-40d9-ae0e-5c57670b2fb1.approval_state","label":"3 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"8b1d25e6-d809-4d90-a81e-38387cc3f219":["condition"],"3fc71591-623e-4672-8810-d5754b15bec4":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.user.manager","label":"Trigger - Record Created➛Enrollment Record➛User➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"da3ba851-4dbb-40d9-ae0e-5c57670b2fb1":["approval_conditions"]}}]</label_cache>
         <master_snapshot>00414dcc9364b210da4331697bba1096</master_snapshot>
         <master_snapshot_digest/>
         <name>Training life cicle</name>
@@ -36,7 +36,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>05faf8449364b210da4331697bba109c</sys_id>
-        <sys_mod_count>23</sys_mod_count>
+        <sys_mod_count>25</sys_mod_count>
         <sys_name>Training life cicle</sys_name>
         <sys_overrides/>
         <sys_package display_value="Training Gustavo" source="x_1519575_traini_2">0be776efc398ba1053f8f8ddd40131f1</sys_package>
@@ -44,7 +44,7 @@
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
         <sys_update_name>sys_hub_flow_05faf8449364b210da4331697bba109c</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:41:10</sys_updated_on>
+        <sys_updated_on>2025-10-10 10:58:52</sys_updated_on>
         <type>flow</type>
         <updation_source/>
         <version>2</version>
@@ -85,14 +85,14 @@
         <identifier>05faf8449364b210da4331697bba109c</identifier>
         <runner>FDTriggerRunner</runner>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2025-10-08 19:41:10</sys_created_on>
-        <sys_id>f1fd921493603610da4331697bba10c6</sys_id>
+        <sys_created_on>2025-10-10 10:58:52</sys_created_on>
+        <sys_id>1e99fa7493e8b610da4331697bba10d8</sys_id>
         <sys_mod_count>2</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:41:10</sys_updated_on>
+        <sys_updated_on>2025-10-10 10:58:52</sys_updated_on>
         <trigger display_value="">18414dcc9364b210da4331697bba10c5</trigger>
     </sys_trigger_runner_mapping>
-    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=05faf8449364b210da4331697bba109c^sys_idNOT INf1fd921493603610da4331697bba10c6"/>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=05faf8449364b210da4331697bba109c^sys_idNOT IN1e99fa7493e8b610da4331697bba10d8"/>
     <sys_hub_flow_stage action="delete_multiple" query="flow=05faf8449364b210da4331697bba109c"/>
     <sys_flow_cat_variable_model action="delete_multiple" query="id=05faf8449364b210da4331697bba109c^sys_idNOT IN05fabcc49364b210da4331697bba10a6"/>
     <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
@@ -316,10 +316,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-08 19:41:07</sys_created_on>
         <sys_id>05fd521493603610da4331697bba109d</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>4</sys_mod_count>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
-        <sys_updated_by>benjamin.schkade</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:46:16</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 10:59:40</sys_updated_on>
         <ui_id>3e355fcd-5167-4810-a7bf-546117045a31</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/9WW227UMBCGX6XK9WYV57BJeocolZCgSG3hpkLR2B63lhwnOE5pWfXdsZPsqbsUChSJS4899j+/54tztQwkD46DlBecl4JEghASkSgjMSmwQMryRY5xEcwCDTW6lQZZY7gb34LqfWC5TMs4zwtOwjzHPEwxjsKyFDRcCAQsk4RmQOdj3sODy+SyaxXcf5o2cBF2IxU3qIPjq8+zoAXjzrJoguPlo6lfFauAonJLz1dqH6u3960f84b1NWpbyVXw3ZR5Ms0cvT1xMy7JyyGzAO8sao5OhwDV4SyoQXOwjblfRwwC/6DVJnAjtR0LreGuk9/cyUns1wl0lbHJhPWwmgwaw+IELFxY0zPbm7VfjWTYjZ5wFNAr+3o7Ni740FrZ6DHFAlWr7Eb1tT4bHQnWG2zdR985Edj6Qr1yd7irQlzcNF/PVyJPpR4smUpUDQO1HoG1RtLeejnLoJeXh9wew4f9RoXDwhraVurrqjXNrRzOc+rr+bVyg7lQzVcns5PXeg7Mlzp3NwHzUxc/GcKfwEhf93u3jUv2Z37U8kuPb30fcRLlSRmxMI+zJEwjBiEtOA2BxiJL00WxoCR4mAXdffdaQddtHHNXVX3pfcGjf5NT1WD24HQ1NJxPZka29pWTd4uTPw+zibqCPNXISbzp2609N+TdVSQjZZZnlTUgtaziCrVplPLW7XP2ZnvuecT9gtAVcZdDnx0WPkG3F3u3nXt0Nk5MyMXPRG7s1QPEFdF/RNxU1p8jt+P1LnE7bv8T4BilVFAsQ0IZC9Mci7CIIQ8xi1gi4iSKcvEbwP0Ms/Tp7t163HRjpZAMhkvcgFa4961clEWZxFGyIBGHNEnIoswpBRIB2WftPWi4RnP0qvVGOt3PfuN+rnlF3Nmu6MOlTOhtANgl73wrPoGXPA3eyNnvPHXudvHWXx7WIFU1NtIPaHxU218m80dKdnAFIZBZ5JWQqLjruGrIeZF3U1wgGHZz6k/ydziyuYv2zsU6wN0Ze2hvX+fLkX2531Md2mqypfIbVKIxNfiOGCp8/EFIS4J5EhdhuYjdBwGTLKQ8SULiPhDofh5FzF/mBf78HXANCVz5CgAA</values>
@@ -340,10 +340,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-08 19:41:07</sys_created_on>
         <sys_id>49fd521493603610da4331697bba10a0</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>4</sys_mod_count>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
-        <sys_updated_by>benjamin.schkade</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:46:17</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 10:59:40</sys_updated_on>
         <ui_id>37cdd88d-3b2d-44d6-80dd-a302daeb1208</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/9WW227UMBCGX6XK9WYV57BJeocolZCgSG3hpkLR2B63lhwnOE5pWfXdsZPsqbsUChSJS0889j//zLfeq2UgeXAcpLzgvBQkEoSQiEQZiUmBBVKWL3KMi2AWaKjR7TTIGsPd+hZU7wPLJScIosxISMgiC1NeliFlRRmmiVhkGAkRcT4f8x4eXCaXXavg/tN0gIuwG6m4QR0cX32eBS0Yd5dFExwvH336VbEKKCq39Xyl9rF6e9/6NW9YX6O2lVwF302ZJ9OXo7cn7otL8nLILMA7i5qj0yFAdTgLatAcbGPu1xGDwD9otQncSG3HQmu46+Q3d3MS+30CXWVsMmG9rCaDxrA4AQsX1vTM9mbtVyMZdqMnHAX0yr7ejo0bPrRWNnpMsUDVKrtRfa3PRkeC9QFb/eg7JwJbX6hX7i53VYiLm+br+UrkqdSDJVOJqmGg1iuw1kjaWy9nGfTy8pDbY/iw36hw2FhD20p9XbWmuZXDfU59Pb9WbjEXqvnqZHbyWs+B+VLnrhMwP3XxkyH8CYz0db93x7hkf+dHLb/0+NbPESdRnpQRC/M4S8I0YhDSgtMQaCyyNF0UC0qCh1nQ3XevFXTdxjHXqupL7wse/ZucqgazB6erYeB8MjOyta+cvFuc/HmYTdQV5KlBTuLN3G6duSHvriIZKbM8q6wBqWUVV6hNo5S3bp+zN9vfnkfcLwhdEXc5zNlh4RN0e7F327lHZ+OHCbn4mciNs3qAuCL6j4ibyvpz5Ha83iVux+1/AhyjlAqKZUgoY2GaYxEWMeQhZhFLRJxEUS5+A7ifYZY+Pb1bj5turBSSwdDEDWikSIEsSlYmcZQsSMQhTRIXyCkFEtF0n7X3oOEazdE5tt5J5M9/5H4ueoXc2a7qw7VM7G0I2EXvfCs+kZc8Td4I2u+8da69eOu7hzVIVY2T9AMcH9X2l9H8kZIdXkEIZBZ5JSQq7kauGnJe5OEUFwiG3Zz6m3wPRzh32d5prCPc3bHH9nY7Xw7ty/2Z6tBWky2VP6ASjanBT8RQ4eNfhLQkmCdxEZaL2P0iYJKFlCeJ+ydJGSKgiPnLPMGfvwNiozne+goAAA==</values>
@@ -364,10 +364,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-08 17:18:10</sys_created_on>
         <sys_id>763db19893acf210da4331697bba1016</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>9</sys_mod_count>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
-        <sys_updated_by>benjamin.schkade</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:46:16</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 10:59:40</sys_updated_on>
         <ui_id>d1eaf951-1165-4d99-bc89-43f65e0ff0dd</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+VVXW+bMBT9K5GfEYKQZE3epmSRJnWt1E596Spk7EtiyRhmmzRZlP++CxiCkqpLpb5E4+1+2ecczoXnPRGczMgIeBBOwwmLwigaBsHwZhQmkygJhzyiACHxiKIZYKcGlmuO8YbKskrs93MN1AKPQ5+VWoOyhwPWuTCFpLsn14YZthaSY53Mnl88UlCNJ1rQZLY/KV0KSdIEJLY+tJhOMdpdUcU8Z2WGuGLRJm/d5MJVBt8XWMGhCk4YeAS2FhQHBJJSacAjGVWc2lzvyMzqEhNImt8rues61kLZhmhGt0b8wZtHQdWXAjJjToQujJ1ATTpdUEsf8WRmS93plQsGptGEQ0pLaef9XNNwX1iRq2bE0kS207ksM3XXKEK6A3rvozQIAoqKZ4W8oZU+rvPXhxbkUqhaEkdR5ozKLqLWapGUtoKzJyCh1jijRSHUKi50vhH1MELJ/JXEwE9l/op3GrFSPmUVbh9Vpf4S84s6/US1qEj8wGNw+OARszNzSY05UkEN499lhaQh5ijEtQq1BHHthGqYaVHYr3jVBhzwg+dMn4zfcxibHg3VO/No/G0cjsPp+Ms4tpoKJeJhDErnUlYynC/At37tY6twAdB2FX7WBngbuNuGs9xtf3Zw1xTcLow/bRdurmkXHI2rX4Z/rUAwfPcj23NS7XrTs7+x+NH/VQZBxEfnbj+pfszvF6Bq/b4UILl5A2ZrdsgQloW4gX1ieFccPLli9wP4NNeHk6B+rsj7/81/4OUvS5hrzv4IAAA=</values>
@@ -388,10 +388,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-08 17:18:10</sys_created_on>
         <sys_id>7e3db19893acf210da4331697bba1015</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>9</sys_mod_count>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
-        <sys_updated_by>benjamin.schkade</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:46:16</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 10:59:40</sys_updated_on>
         <ui_id>8ce32716-8891-4c08-9f85-a9d16ea7ab7a</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+VYTW/bOBD9K4LOjlfyt3MrEhgo0G2AJttLt0tQJBVzlyZVkkqaGP7vHYqUbdiKbaEOkGBv5nBIvpl5b0j52zLmNL6M6TSZ5tPpcDJOkn4/SUajPsFplvVHJEsyPIg7scQLBp4WZ4LB8AGL0o3Nk8FFoRWMkf/BNExTbgqBn74Grw/BBWbInAuqmYwvv33vxAXWsK+FNZfLnalTgQmcMQGudwHZDlD7VKyHqJrztk/by6LPfkJp6qAknZj9tExSBhhyLAzrxAssKbZKP60tmmF6I8XGMOfSwo6xc/5p+DOcO0mcX84gKsL83HqIQpK8Ob/GFt9aXRJb6uBK5ooTZnw+KMtxKezVts073BSWK+mX+LD9aiXKhfzs0xGvN6hrApbSAAhWuEAd8hBGfjtXj19qlDMuq5yESaEIlLEeYWs1z0rr8CxjJtgCNkILIAKX98jVnFeLAcuiey9g0M2FeoRDDb+XXUwc8C7kFXdnYL+uzF+x5i6KP2Gbikw5F8AQ5EtoVKmrVD4gIkpTTWgsjd8rXnUcJa8ENmYTOaQc/Sgdbp+HEDHySXNLiOaF/QBbPLAQ3KpTa2N4kILTDeWIkpQ7FKZZIH+XsANdLq+AOZZRlHZJqSHJdrX6x1gweQfN/mUE5vdl9Ft7tRTe8ahr4V1th92UiiDBPdunpg2CBNOzSXCQJO9JhHD429Nge1X5FByRVkoPkoxu+GSUtsjncktb+wppzfMTINQ8v3HMjLKnl1AFmuecCdp008zcxM5N0/t/3jRvkuQAiCJfPS4Fl9WzAYC+FvuHB6mXpTs8q+i1da84GzZkXwM4sip6bq2EE+DUSriFs6M7j6cBYt3vK8rs9vraGATQP5sA+r3zCGC5DnOdyIac1y9FV83a/9n5411/oODWgnTVJLBWZ6Ztz+yt9gXcb6XgbbL5mesXOHfmJ+ULiuy8ZguYw9JwHvL6RY+c3jO7Ob32oso+YvFf03xgHKoLVYX3Cs/T9OAXUrb1POU5WkDleAGvaM0IkMMgrBnKVSkpCu/nDZFcJXOujQ3O+43mCwP9yEiBMCM7Z1HlHa29W17Ex+OoU/kxj+pAwmkmgkCiKpBoHUi7sNs0rcEZH6fnblozzEVVDfg0KrbKybRW+oXGdaSQBxhxYlc7EVR6VlC/3/aaJNDY/o5gfRff2edvTYThbNDDo3E/TZMkTeg4mYzH6WSU5SM8HuQbjSJkJIFuCjvnQBXYHtXUqOuc7Pcf31LbNpoTUNUUvFbSfUb3xjZysKC+UQ3rOPDQUDKlBMNyp6PcwT3xxyzgD3wdvrmu8i7+dSr53W6mvakx16/1bij5X5L/KNlHR7EJS3qTlJKLyTgdXwxyOrqYUjy8wNNsOO5TRgb5OZ8C338BGKjjIscVAAA=</values>
@@ -412,10 +412,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-08 17:06:18</sys_created_on>
         <sys_id>998ab99493acf210da4331697bba1045</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>9</sys_mod_count>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
-        <sys_updated_by>benjamin.schkade</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:46:16</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 10:59:40</sys_updated_on>
         <ui_id>492778d1-77e7-4e20-99fb-6feae933b5ab</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+VVXW+bMBT9K5GfEYKQZE3epmSRJnWt1E596Spk7EtiyRhmmzRZlP++CxiCkqpLpb5E4+1+2ecczoXnPRGczMgIeBBOwwmLwigaBsHwZhQmkygJhzyiACHxiKIZYKcGlmuO8YbKskrs93MN1AKPQ5+VWoOyhwPWuTCFpLsn14YZthaSY53Mnl88UlCNJ1rQZLY/KV0KSdIEJLY+tJhOMdpdUcU8Z2WGuGLRJm/d5MJVBt8XWMGhCk4YeAS2FhQHBJJSacAjGVWc2lzvyMzqEhNImt8rues61kLZhmhGt0b8wZtHQdWXAjJjToQujJ1ATTpdUEsf8WRmS93plQsGptGEQ0pLaef9XNNwX1iRq2bE0kS207ksM3XXKEK6A3rvozQIAoqKZ4W8oZU+rvPXhxbkUqhaEkdR5ozKLqLWapGUtoKzJyCh1jijRSHUKi50vhH1MELJ/JXEwE9l/op3GrFSPmUVbh9Vpf4S84s6/US1qEj8wGNw+OARszNzSY05UkEN499lhaQh5ijEtQq1BHHthGqYaVHYr3jVBhzwg+dMn4zfcxibHg3VO/No/G0cjsPp+Ms4tpoKJeJhDErnUlYynC/At37tY6twAdB2FX7WBngbuNuGs9xtf3Zw1xTcLow/bRdurmkXHI2rX4Z/rUAwfPcj23NS7XrTs7+x+NH/VQZBxKNzt59UP+b3C1C1fl8KkNy8AbM1O2QIy0LcwD4xvCsOnlyx+wF8muvDSVA/V+T9/+Y/8PIXHKrHWP4IAAA=</values>
@@ -436,10 +436,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-08 13:40:58</sys_created_on>
         <sys_id>998b499893a8f210da4331697bba1068</sys_id>
-        <sys_mod_count>8</sys_mod_count>
+        <sys_mod_count>10</sys_mod_count>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
-        <sys_updated_by>benjamin.schkade</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:46:16</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 10:59:40</sys_updated_on>
         <ui_id>1830f72b-c02e-4bcb-83e9-225d3f53e47d</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+VVXW/aMBT9K8jPKMoHsMLbBEOa1LVSO/WlqyLHvgFLjpPZDoUh/vtuEidEUHVU6gta3u6Xfc7JucnznghOZmQE3A+mwYRFQRSFvh/ejIJkEiVByCMKEJAhUTQD7NTAcs0x3lBZVon9fq6BWuBx4LFSa1D2cMA6F6aQdPfk2jDD1kJyrJPZ88uQFFTjiRY0me1PSpdCkjQBia0PLaZTjHZXVDHPWZkhrli0yVs3uXCVwfcFVnCoghP4QwJbC4oDAkmpNDAkGVWc2lzvyMzqEhNImt8rues61kLZhmhGt0b8wZtHftWXAjJjToQujJ1ATTpdUEsf8WRmS93plQsGptGEQ0pLaef9XNNwX1iRq2bE0kS207ksM3XXKEK6A3rvozQIAoqKZ4W8oZU+rvPXhxbkUqhaEkdR5ozKLqLWapGUtoKzJyCh1jijRSHUKi50vhH1MELJvJXEwEtl/op3GrFSHmUVbg9Vpd4S84s6/US1qEj8wGNw+DAkZmfmkhpzpIIaxr/LCklDzFGIaxVqCeLaCdUw06KwX/GqDTjgh6EzfTJ+z2FsejRU78yj8bdxMA6m4y/j2GoqlIjDGJTOpaxkOF+Ab/3ax1bhAqDtKvysDfA2cLcNZ7nb/uzgrim4XRh/2i7cXNMuOBpXvwz/WgE/fPcj23NS7XrTs7+x+NH/Vfp+xMNzt59UP+b3C1C1fl8KkNy8AbM1O2QIy0LcwD4xvCsOnlyx+wF8muuDiV8/V+T9/+Y/8PIXds2DLP4IAAA=</values>
@@ -460,13 +460,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-08 17:56:51</sys_created_on>
         <sys_id>bd16065493ecf210da4331697bba1004</sys_id>
-        <sys_mod_count>4</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
-        <sys_updated_by>benjamin.schkade</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:46:16</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 10:59:40</sys_updated_on>
         <ui_id>da3ba851-4dbb-40d9-ae0e-5c57670b2fb1</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1Yy27bOhD9lYBrx5UsS5a9C+IboEUfQJJ2EwcCTVE2C5pySSqNa+jfOxKpR/269r3uIk03QTgzpM4cnSOSflgjFqMRGoRJjw6HPWfqOo7nOKFPnNCjU28QDDxMHNRBAi8oVEpKUhnD+AnzrAis19eSYk3jyO2STEoqdJ5DPmZqyfHqiy2DCJkzHkMejR4eO2iJJayoqUSj9UbqWEgcTymH0tsK0yZGvVoW4zgl2QJwRawKvrczxzZz8XYMGZhUwHE6iD5rKmIKOBLMFe2gBRYx1qlcoZGWGQSg5/iT4Ku6Ys6ENn0u8LNiP+DBXq+oSyg0RiwH9TCy/JhwMsYa38HKRGeypitlhCpDSUwTnHF93Y6Zgk9LzVJhpmg85dXslGcL8dEQguoFWq8jUwCCLos+C+SmreRunn6/rUDeMFEyYlvkKcG8HmGtJZtmuoCzRpTTkuIFXi6ZmEVLmT6xcjJAWXRnHAbdhKff4ZmKzUQXkwJ3F1jF3RuIj8vwFyxZ0cQHWAYm5x2kVuqaY6WaVoDD6FtWIDGN2RaikgVDQTGPSLbUV/CUJ1pjNsECr9UI/LejMM/zjnXGlByUIWlUZ57cGOM5cn136A/8SEvMBIt6ERUy5bzgadsg/7Rzp1nlCIyVVe4tyA3M1ijlMCpzv/qknHbx0SSsTdzDNrGRxidGYDtsEjovyCa2rRfvkz0WqXVP+4Hnw59B4jluz3VCGoQhGTqYhEHg971GQ4AAesA8gletYO3GAWfYBY6AUUn7yuK4uK1w7AVo5a7gxYjZhtTvqqCVee9Eme/fDtzgNQk9Y/cbLJvIFs+/xxHF4z4L9i2jbwsdBb1pMHTC+DJOnOllP/T8S0yoc0kD16d+HBDf9X6Dixz30Jc5DneINGGUt89XVWLbTK3MaaY6AtWWqW4srH1wraXK4a4dpJy/sYOcz1qh47wkb72Cs1ZtAXJQbLS1kXxNMykOOCCaM1UqY68TWhWnOeIIkJUj3hmUm4bYBP9f/OD99cOf74e+f1BqrcN5rWqSipgViFXLFebLTNUt/UqJVldi9flhx128mwJECExXXZASnlGZ54/bDvqfq53mtiMoqK/2Gafq3yixXmvOeXZS22/N6dAmref657rsvzDLvZZ7DDmotWTYaCvOgCCQe/u3rQkysCdoNEEiFXSCOhNUVEWFuMowVAC4OlHG1us8N5FMYruA2xo2s2O8UmWlInMagzbL6C+RqDSDjZ/jp7UjOKn8N87oxdiQsk1TdY2qcBpe2NZed2cLypXe3LP2nuefbc/r/7XfOS5NUX2tgA0Nvn5n9OTjT4QS7mVvFgAA</values>
+        <values>H4sIAAAAAAAA/+1YXW/aPBT+K5WvKUsICYG7qqzSpvfdpLbbTaki4zjgyTjMdroylP++k9j5GF+DiV103U1Vn3PsPOfJ88Q2D2vEYjRCgzDp0eGw50xdx/EcJ/SJE3p06g2CgYeJgzpI4AWFSklJKmMYP2GeFYH1+lpSrGkcuV2SSUmFznPIx0wtOV59tmUQIXPGY8ij0cNjBy2xhBU1lWi03kgdC4njKeVQelth2sSoV8tiHKckWwCuiFXB/+zMsc1cvBtDBiYVcJwOos+aipgCjgRzRTtogUWMdSpXaKRlBgHoOf4o+KqumDOhTZ8L/KzYd3iw1yvqEgqNEctBPYwsPyacjLHGd7Ay0Zms6UoZocpQEtMEZ1xft2Om4ONSs1SYKRpPeTU75dlCfDCEoHqB1uvIFICgy6LPArlpK7mbp99uK5A3TJSM2BZ5SjCvR1hryaaZLuCsEeW0pHiBl0smZtFSpk+snAxQFt0Zh0E34ek3eKZiM9HFpMDdBVZx9wbi4zL8GUtWNPE/LAOT8w5SK3XNsVJNK8Bh9DUrkJjGbAtRyYKhoJhHJFvqK3jKE60xm2CB12oE/ttRmOd5xzpjSg7KkDSqM09ujPEcub479Ad+pCVmgkW9iAqZcl7wtG2Qt+3caVY5AmNllXsLcgOzNUo5jMrczz4pp118MAlrE/ewTWyk8YkR2A6bhM4Lsolt68X7ZI9Fat3TfuD58GeQeI7bc52QBmFIhg4mYRD4fa/RECCAHjCP4FUrWLtxwBl2gSNgVNK+sjgubiscewFauSt4MWK2IfW7Kmhl3jtR5vu3Azd4TULP2P0GyyayxfOfcUTxuE+Cfc3ou0JHQW8aDJ0wvowTZ3rZDz3/EhPqXNLA9akfB8R3vT/gIsc99GWOwx0iTRjl7fNVldg2UytzmqmOQLVlqhsLax9ca6lyuGsHKedv7CDns1boOC/JW6/grFVbgBwUG21tJF/STIoDDojmTJXK2OuEVsVpjjgCZOWI9wblpiE2wf+OH7x/fvj7/dD3D0qtdTivVU1SEbMCsWq5wnyZqbqlXyjR6kqsPj3suIt3gWrZBRXhGZV5/rhtnt9f6DSPHdF4faHPOFW/IsI6rDnd2UltlzVnQpu0Tuuf64r/woz2Wm4v5KDWkmGjrTgDgkDp7V+0JsjAnqDRBIlU0AnqTFBRFRXiKsNQAeDqRBlbr/PcRDKJ7QJua9jMjvFKlZWKzGkM2iyjP0Wi0gw2fo4f1I7gpPLfOKMXY0PKNk3V5anCaXhhWzvcnS0oV3pzz9o7nX+2na7/z37nuCpF9WUCtjH4+p3Rk48/ADEyh0hlFgAA</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=bd16065493ecf210da4331697bba1004"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -484,10 +484,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-07 18:57:16</sys_created_on>
         <sys_id>f45ac1c893a4b210da4331697bba10d8</sys_id>
-        <sys_mod_count>13</sys_mod_count>
+        <sys_mod_count>15</sys_mod_count>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
-        <sys_updated_by>benjamin.schkade</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:46:16</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 10:59:40</sys_updated_on>
         <ui_id>26ba01ed-e88b-4747-abb2-8ac157689337</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/9WW227cNhCGX8XQ9WohStqV5LvAroEAqQPYbm6CQBiSQ5sAdQhFOXYXfvcOJe3Ju3HipC7QSw5P//wzn6jPq0DL4DRIZS5loVikGGMRixYsZjnmyEW2zDDOg1lQQ4W00qJorKTxPZjeB1arM4vgUJZsLnprsXZPTzQvddcaePw0LaOIuNNG0nxw+vnLLGjB0okObXC6ejb1s5IMcDS09Gqt6blG99j6sWxEX5GuUq+DH6ad59PMyftzmqFNXg6bBfjgsJZIOhSYDmdBBbUE19jHTYSSlh9rsw3c6dqNiVbw0Om/6eYk9usUUmZiMmEzLCeDxrA6BwfXzvbC9XbjV6MFdqMnEhX0xp3txsYFH1unm3rc4oCb9e7G9FV9OToSbA7YqUffkQhsfaJeOV1OWajru+bb1Vrkha4HS6YUTSPAbEbgnNW8d17OKuj1zTG3x/Bxv9HgsLCCttX1bdna5l4P95H6an5raDBXpvlGMjt9W89B+FTnVAmYX1D8fAh/Aqt93n/SMbTZ3/lXrb/2+N73kWRRlhSRCLN4kYRpJCDkueQh8Fgt0nSZLzkLnmZB99idGei6rWNUqvJr7xMe/ZucKgezB6fLoeH8ZmF1696RvHuc/HmaTWzl7KVGTuJt3+6cueXroWQLViyyReks6FqXcYm1bYzx1h1y9sfu3OuI+wmha+Juhj47LnyC7iD2YXfvyeU4MSEXvxK5sVePEJdH/yPiprR+H7k9r/eJ23P7PwFOcM4VxyJkXIgwzTAP8xiyEBeRSFScRFGmfgG4H2GWvty9O09Y3TittIChiFvQMCsSIfOoSCDlMYskpEnClkXGOdA3BA5Ze9e2ZjrnhN4cJFXy9e/cj3WvqbvcF348nQm/LQT79F3txCf4kpfhG1n7leeOKoz3voBYgTbl2EzfIfJZbv8ynd9TsocsKIXC/8gojUZS15XDnjd5O9U1ghV3F/4mX8ORz3289wpLkNMdB3jvlvPt6L457KkOXTnZUvoDStXYCnxHDBk+/yikBcMsifOwWMb0UcBkEXKZJCGjjwQioIrl27zCX/4B6pX6T+MKAAA=</values>
@@ -513,10 +513,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-08 15:09:44</sys_created_on>
         <sys_id>eddf1554932cf210da4331697bba1081</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:41:07</sys_updated_on>
+        <sys_updated_on>2025-10-10 10:58:50</sys_updated_on>
         <ui_id>8b1d25e6-d809-4d90-a81e-38387cc3f219</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1UTW/bMAz9K4PPiSHbcdrmVmwoMGBbgbXoZSsMWqITYbLkSXLSLMh/H+WPNGgTbBh63M16FB8fKT7vItP6pvXu3lw7J5c6Wnx7nERSB4y+d5GGGqNFxI0W0kujiw6YRGtQbQhA01izRkGQkK5RsH14HeErqYTFgb0BSxwebbTYvQj5bYOFghIVEdx5K/WS0qWgU8WgSq54wrN0nqWMpZezpJxnZZKKDBAyujcmvh/FvvvUIZOzXYR6hLuxkrEiyErYJMInj1qQ/EUFyuEkqkEL8MZuD4hFELdaPQMrqT3RReHyk5O/iDvN83CxQuqRYx88HIthZD3MV0ZyvG2CwB7xUKohhxvV1vpL30cYNlbQKj8Om5DWER82QXRQMUiq7lZm83UseCN11+AQVIaDOpzA0xjK1qMLD4MKayIqanpHGk4RHlN2yaSljpeKDnGlzIaKhs2JgQfhMc0I4hvCP3TwA1gZuvhMNJTcyyzBSV50W0Z03lIL+24sxc82COobHFop+mnQBcetbPw11VnjoHo/eb2iR9u52wnISrjMk+lMlOV0xsTVFJDhNOf5xfyClWlVJnG/qqAK58Hjfv+9ZSwT51f7rWjfwhdXkFd5wvLTvpjNT/nihCPOmyH9gxnC8/2lFxhj/81wbAbpin6ph9664v/shcew+H0F1++NQC4dCbkP2Mfxrx4CW1oAyY+hjbE/QgvP2P43qrPxeh8GAAA=</values>
@@ -540,10 +540,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-08 17:18:10</sys_created_on>
         <sys_id>fa3db19893acf210da4331697bba1014</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:41:07</sys_updated_on>
+        <sys_updated_on>2025-10-10 10:58:50</sys_updated_on>
         <ui_id>3fc71591-623e-4672-8810-d5754b15bec4</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1UwW7bMAz9lcFnx5DtOG1yKzYUGLCtQFv0shUGLdGJNlnyJDlpFuTfR9lOGmwpNgw97mY9iuR71KN3kel823l3b66ck0sdLT4/xpHUAaPvXaShwWgRcaOF9NLosgfiaA2qC4FbbFtr1igIE9K1CrYPZ0J8JZWwONZvwVIVjzZa7H4J+W2LpYIKFVW481bqJaVLQaeaQZ3OecrzbJZnjGWX07Sa5VWaiRwQcrp3SHx7oPvmQ4/EL+oI/Qh3h07GikArZXGETx61IPqLGpTDOGpAC/DGbo+IRRA3Wj0DK6k9lYvC5Scnf1DtrCjCxRpJI8cheDyW48wGmK+M5HjTBoID4qFSYw43qmv0p0FHmDbW0Cl/mDYhnaN62AbSgcVIqb5bmc3toeG11L3AMagMB3U8gacxVJ1HFx4GFTZUqGygbWk4ZXhM2ScTlyZZKjoktTIbahq8kwAPxBOaESTXhL/r4QewMqj4SGUoeaBZgZO87H1G5bwlCft+LOX3LhAaBI5SymEadMFxK1t/RX3WOLLex7+b9MSfu52AvILLIp1MRVVNpkzMJ4AMJwUvLmYXrMrqKk2gtyqo0nnwuN9/6RjLyZVfkftz3n6tsq+xF3Mo6iJlxfm9mM7O7cWZjXh5GbI/LEN4vr/cBcbY/2U4XQbpysHUo7a++T/vwmMw/tDBDb4RyKUjIvcBe3/4r4fAlgwg+Sm0MfZbkPCM7X8CRXbYzCEGAAA=</values>
@@ -613,7 +613,7 @@
         <description/>
         <flow_priority>MEDIUM</flow_priority>
         <internal_name>training_life_cicle</internal_name>
-        <label_cache>[{"name":"da3ba851-4dbb-40d9-ae0e-5c57670b2fb1.approval_state","label":"3 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"8b1d25e6-d809-4d90-a81e-38387cc3f219":["condition"],"3fc71591-623e-4672-8810-d5754b15bec4":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Enrollment Record➛Opened by➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"46dc8a5f-0dd7-48f2-b5de-a65a79f17862":["approval_conditions"],"da3ba851-4dbb-40d9-ae0e-5c57670b2fb1":["approval_conditions"]}},{"name":"Created_1.current.user","label":"Trigger - Record Created➛Enrollment Record➛User","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1519575_traini_2_enrollment","column_name":"user","usedInstances":{"ff7e2c0c-0a3d-48c9-a5cb-ecc9e16e41e3":["conditions"]}},{"name":"Created_1.current.training_agenda.training_date","label":"Trigger - Record Created➛Enrollment Record➛Training Agenda➛Training date","reference":"","reference_display":"Training date","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"x_1519575_traini_2_schedule","column_name":"training_date","usedInstances":{"0f5b2349-1275-47e9-a805-88bc29899b8e":["conditions"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Enrollment Record","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"reference","base_type":"reference","usedInstances":{"26ba01ed-e88b-4747-abb2-8ac157689337":["record"],"1830f72b-c02e-4bcb-83e9-225d3f53e47d":["record"],"46dc8a5f-0dd7-48f2-b5de-a65a79f17862":["record"],"492778d1-77e7-4e20-99fb-6feae933b5ab":["record"],"8ce32716-8891-4c08-9f85-a9d16ea7ab7a":["conditions"],"d1eaf951-1165-4d99-bc89-43f65e0ff0dd":["record"],"da3ba851-4dbb-40d9-ae0e-5c57670b2fb1":["record"]},"attributes":{}},{"name":"Created_1.table_name","label":"Trigger - Record Created➛Enrollment Table","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"table_name","base_type":"table_name","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"Created_1.current.training_agenda","label":"Trigger - Record Created➛Enrollment Record➛Training Agenda","reference":"x_1519575_traini_2_schedule","reference_display":"Schedule","type":"reference","base_type":"reference","parent_table_name":"x_1519575_traini_2_enrollment","column_name":"training_agenda","usedInstances":{"ff7e2c0c-0a3d-48c9-a5cb-ecc9e16e41e3":["conditions"]}},{"name":"492778d1-77e7-4e20-99fb-6feae933b5ab.record","label":"5 - Update Record➛Enrollment Record","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"reference","base_type":"reference","usedInstances":{"3e355fcd-5167-4810-a7bf-546117045a31":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d1eaf951-1165-4d99-bc89-43f65e0ff0dd.record","label":"9 - Update Record➛Enrollment Record","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"reference","base_type":"reference","usedInstances":{"37cdd88d-3b2d-44d6-80dd-a302daeb1208":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <label_cache>[{"name":"d1eaf951-1165-4d99-bc89-43f65e0ff0dd.record","label":"9 - Update Record➛Enrollment Record","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"reference","base_type":"reference","usedInstances":{"37cdd88d-3b2d-44d6-80dd-a302daeb1208":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"492778d1-77e7-4e20-99fb-6feae933b5ab.record","label":"5 - Update Record➛Enrollment Record","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"reference","base_type":"reference","usedInstances":{"3e355fcd-5167-4810-a7bf-546117045a31":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.training_agenda","label":"Trigger - Record Created➛Enrollment Record➛Training Agenda","reference":"x_1519575_traini_2_schedule","reference_display":"Schedule","type":"reference","base_type":"reference","parent_table_name":"x_1519575_traini_2_enrollment","column_name":"training_agenda","usedInstances":{"ff7e2c0c-0a3d-48c9-a5cb-ecc9e16e41e3":["conditions"]}},{"name":"Created_1.table_name","label":"Trigger - Record Created➛Enrollment Table","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"table_name","base_type":"table_name","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"Created_1.current","label":"Trigger - Record Created➛Enrollment Record","reference":"x_1519575_traini_2_enrollment","reference_display":"Enrollment","type":"reference","base_type":"reference","usedInstances":{"26ba01ed-e88b-4747-abb2-8ac157689337":["record"],"1830f72b-c02e-4bcb-83e9-225d3f53e47d":["record"],"46dc8a5f-0dd7-48f2-b5de-a65a79f17862":["record"],"492778d1-77e7-4e20-99fb-6feae933b5ab":["record"],"8ce32716-8891-4c08-9f85-a9d16ea7ab7a":["conditions"],"d1eaf951-1165-4d99-bc89-43f65e0ff0dd":["record"],"da3ba851-4dbb-40d9-ae0e-5c57670b2fb1":["record"]},"attributes":{}},{"name":"Created_1.current.training_agenda.training_date","label":"Trigger - Record Created➛Enrollment Record➛Training Agenda➛Training date","reference":"","reference_display":"Training date","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"x_1519575_traini_2_schedule","column_name":"training_date","usedInstances":{"0f5b2349-1275-47e9-a805-88bc29899b8e":["conditions"]}},{"name":"Created_1.current.user","label":"Trigger - Record Created➛Enrollment Record➛User","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1519575_traini_2_enrollment","column_name":"user","usedInstances":{"ff7e2c0c-0a3d-48c9-a5cb-ecc9e16e41e3":["conditions"]}},{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Enrollment Record➛Opened by➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"46dc8a5f-0dd7-48f2-b5de-a65a79f17862":["approval_conditions"]}},{"name":"da3ba851-4dbb-40d9-ae0e-5c57670b2fb1.approval_state","label":"3 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"8b1d25e6-d809-4d90-a81e-38387cc3f219":["condition"],"3fc71591-623e-4672-8810-d5754b15bec4":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.user.manager","label":"Trigger - Record Created➛Enrollment Record➛User➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"da3ba851-4dbb-40d9-ae0e-5c57670b2fb1":["approval_conditions"]}}]</label_cache>
         <master>true</master>
         <name>Training life cicle</name>
         <natlang/>
@@ -630,7 +630,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>00414dcc9364b210da4331697bba1096</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>10</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -638,7 +638,7 @@
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:41:09</sys_updated_on>
+        <sys_updated_on>2025-10-10 10:58:52</sys_updated_on>
         <type>flow</type>
         <version>2</version>
     </sys_hub_flow_snapshot>
@@ -722,14 +722,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-07 18:17:37</sys_created_on>
         <sys_id>84414dcc9364b210da4331697bba1098</sys_id>
-        <sys_mod_count>17</sys_mod_count>
+        <sys_mod_count>19</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:41:09</sys_updated_on>
+        <sys_updated_on>2025-10-10 10:58:51</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -806,14 +806,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-07 18:17:37</sys_created_on>
         <sys_id>94414dcc9364b210da4331697bba10a3</sys_id>
-        <sys_mod_count>17</sys_mod_count>
+        <sys_mod_count>19</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:41:09</sys_updated_on>
+        <sys_updated_on>2025-10-10 10:58:51</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -867,13 +867,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-08 17:56:53</sys_created_on>
         <sys_id>0616065493ecf210da4331697bba10a0</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-10-08 17:56:53</sys_updated_on>
+        <sys_updated_on>2025-10-10 10:58:51</sys_updated_on>
         <ui_id>da3ba851-4dbb-40d9-ae0e-5c57670b2fb1</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1Yy27bOhD9lYBrx5UsS5a9C+IboEUfQJJ2EwcCTVE2C5pySSqNa+jfOxKpR/269r3uIk03QTgzpM4cnSOSflgjFqMRGoRJjw6HPWfqOo7nOKFPnNCjU28QDDxMHNRBAi8oVEpKUhnD+AnzrAis19eSYk3jyO2STEoqdJ5DPmZqyfHqiy2DCJkzHkMejR4eO2iJJayoqUSj9UbqWEgcTymH0tsK0yZGvVoW4zgl2QJwRawKvrczxzZz8XYMGZhUwHE6iD5rKmIKOBLMFe2gBRYx1qlcoZGWGQSg5/iT4Ku6Ys6ENn0u8LNiP+DBXq+oSyg0RiwH9TCy/JhwMsYa38HKRGeypitlhCpDSUwTnHF93Y6Zgk9LzVJhpmg85dXslGcL8dEQguoFWq8jUwCCLos+C+SmreRunn6/rUDeMFEyYlvkKcG8HmGtJZtmuoCzRpTTkuIFXi6ZmEVLmT6xcjJAWXRnHAbdhKff4ZmKzUQXkwJ3F1jF3RuIj8vwFyxZ0cQHWAYm5x2kVuqaY6WaVoDD6FtWIDGN2RaikgVDQTGPSLbUV/CUJ1pjNsECr9UI/LejMM/zjnXGlByUIWlUZ57cGOM5cn136A/8SEvMBIt6ERUy5bzgadsg/7Rzp1nlCIyVVe4tyA3M1ijlMCpzv/qknHbx0SSsTdzDNrGRxidGYDtsEjovyCa2rRfvkz0WqXVP+4Hnw59B4jluz3VCGoQhGTqYhEHg971GQ4AAesA8gletYO3GAWfYBY6AUUn7yuK4uK1w7AVo5a7gxYjZhtTvqqCVee9Eme/fDtzgNQk9Y/cbLJvIFs+/xxHF4z4L9i2jbwsdBb1pMHTC+DJOnOllP/T8S0yoc0kD16d+HBDf9X6Dixz30Jc5DneINGGUt89XVWLbTK3MaaY6AtWWqW4srH1wraXK4a4dpJy/sYOcz1qh47wkb72Cs1ZtAXJQbLS1kXxNMykOOCCaM1UqY68TWhWnOeIIkJUj3hmUm4bYBP9f/OD99cOf74e+f1BqrcN5rWqSipgViFXLFebLTNUt/UqJVldi9flhx128mwJECExXXZASnlGZ54/bDvqfq53mtiMoqK/2Gafq3yixXmvOeXZS22/N6dAmref657rsvzDLvZZ7DDmotWTYaCvOgCCQe/u3rQkysCdoNEEiFXSCOhNUVEWFuMowVAC4OlHG1us8N5FMYruA2xo2s2O8UmWlInMagzbL6C+RqDSDjZ/jp7UjOKn8N87oxdiQsk1TdY2qcBpe2NZed2cLypXe3LP2nuefbc/r/7XfOS5NUX2tgA0Nvn5n9OTjT4QS7mVvFgAA</values>
+        <values>H4sIAAAAAAAA/+1YXW/aPBT+K5WvKUsICYG7qqzSpvfdpLbbTaki4zjgyTjMdroylP++k9j5GF+DiV103U1Vn3PsPOfJ88Q2D2vEYjRCgzDp0eGw50xdx/EcJ/SJE3p06g2CgYeJgzpI4AWFSklJKmMYP2GeFYH1+lpSrGkcuV2SSUmFznPIx0wtOV59tmUQIXPGY8ij0cNjBy2xhBU1lWi03kgdC4njKeVQelth2sSoV8tiHKckWwCuiFXB/+zMsc1cvBtDBiYVcJwOos+aipgCjgRzRTtogUWMdSpXaKRlBgHoOf4o+KqumDOhTZ8L/KzYd3iw1yvqEgqNEctBPYwsPyacjLHGd7Ay0Zms6UoZocpQEtMEZ1xft2Om4ONSs1SYKRpPeTU75dlCfDCEoHqB1uvIFICgy6LPArlpK7mbp99uK5A3TJSM2BZ5SjCvR1hryaaZLuCsEeW0pHiBl0smZtFSpk+snAxQFt0Zh0E34ek3eKZiM9HFpMDdBVZx9wbi4zL8GUtWNPE/LAOT8w5SK3XNsVJNK8Bh9DUrkJjGbAtRyYKhoJhHJFvqK3jKE60xm2CB12oE/ttRmOd5xzpjSg7KkDSqM09ujPEcub479Ad+pCVmgkW9iAqZcl7wtG2Qt+3caVY5AmNllXsLcgOzNUo5jMrczz4pp118MAlrE/ewTWyk8YkR2A6bhM4Lsolt68X7ZI9Fat3TfuD58GeQeI7bc52QBmFIhg4mYRD4fa/RECCAHjCP4FUrWLtxwBl2gSNgVNK+sjgubiscewFauSt4MWK2IfW7Kmhl3jtR5vu3Azd4TULP2P0GyyayxfOfcUTxuE+Cfc3ou0JHQW8aDJ0wvowTZ3rZDz3/EhPqXNLA9akfB8R3vT/gIsc99GWOwx0iTRjl7fNVldg2UytzmqmOQLVlqhsLax9ca6lyuGsHKedv7CDns1boOC/JW6/grFVbgBwUG21tJF/STIoDDojmTJXK2OuEVsVpjjgCZOWI9wblpiE2wf+OH7x/fvj7/dD3D0qtdTivVU1SEbMCsWq5wnyZqbqlXyjR6kqsPj3suIt3gWrZBRXhGZV5/rhtnt9f6DSPHdF4faHPOFW/IsI6rDnd2UltlzVnQpu0Tuuf64r/woz2Wm4v5KDWkmGjrTgDgkDp7V+0JsjAnqDRBIlU0AnqTFBRFRXiKsNQAeDqRBlbr/PcRDKJ7QJua9jMjvFKlZWKzGkM2iyjP0Wi0gw2fo4f1I7gpPLfOKMXY0PKNk3V5anCaXhhWzvcnS0oV3pzz9o7nX+2na7/z37nuCpF9WUCtjH4+p3Rk48/ADEyh0hlFgAA</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=0616065493ecf210da4331697bba10a0"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -1064,10 +1064,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-08 17:18:11</sys_created_on>
         <sys_id>133db19893acf210da4331697bba1084</sys_id>
-        <sys_mod_count>10</sys_mod_count>
+        <sys_mod_count>12</sys_mod_count>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:41:09</sys_updated_on>
+        <sys_updated_on>2025-10-10 10:58:52</sys_updated_on>
         <ui_id>3fc71591-623e-4672-8810-d5754b15bec4</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnWaAky4l9CxwEKJA2QBLk0gbCiqRsthSpipQdV/C/d6mHbbQu2qA59mbOcpczox24JaZxVePso7myVq40WXx6DojUHsPfLdFQCrIgzGgunTQ664CAbEA1vnAvqqo2G8ER49JWCnZPZ0psLRWvxTC/ghqnOFGTRftTSXLsLCgU0ZxFLIlnSUxpfDmN8lmSRzFPQECCAxXkQuHV5Ujs3W2HBL9l7HaVx62rpV4N59thysMImpp7VhENiHhxQnNkvyhAWRGQEjQHZ+rdAakF8DutjsBaaofjiL/8YuV3fDBOU3+xECiRib54OGaDZT1cXIMDpNIw19TDVbY2kgnbm8NFAY1yy1Osv3BXeal9i4Ncjd1GNaX+2DtCDgPGL4RIY5GEqLxST33QUTyszfZ+ZHkjdefKUFSGgTqcwKF3eeM8n5YIJUoclJVQVeho5hdAds3IpQxXCg9hocwWH/X7FgLzxEM0FsIbxK87+Alq6VV8wDHY3NPMwUqWdbuJ49AmQfYBsTu7VGDtUSS6m31rPMVe8iAu6/3xLayWlbvClzdi0LEPfl31ky1vWw5JDpdpNJnyPJ9MKZ9PQFAxSVl6MbugeVzkUQjdwoPKrAMn9vvPDaUJ7vYXwdy5hLzV2Nelaw5pkUY0PZ+u6excus7k6pWRiv8QKf89/zJRlNL/kfrnSEmb9UEYtHWPv2Ginn18+jcPXjNpkdqjx96P/zG+sMPlkuwU2pr6qxd1xPY/AITspVytBgAA</values>
@@ -1091,10 +1091,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-08 17:18:11</sys_created_on>
         <sys_id>9b3db19893acf210da4331697bba1082</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>11</sys_mod_count>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-10-08 19:41:09</sys_updated_on>
+        <sys_updated_on>2025-10-10 10:58:52</sys_updated_on>
         <ui_id>8b1d25e6-d809-4d90-a81e-38387cc3f219</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnWaAky4l9CxwEKJA2QBPk0gbCiqRsopSokpQdV/C/d6mHbTQO2qA59mbOcpczox24JbpxdePsg76yVq4qsvj6FBBZeQx/t6SCUpAFYbri0kldZR0QkA2oxhegro3eCI4Ql7ZWsHt8WWFrqbgRw/QaDM5wwpBF+1tJcmwsKBTRnEUsiWdJTGl8OY3yWZJHMU9AQIIDFeRC4dXlSOvDbYcEr/J1u9rj1hlZrYbz7TDlfgS14Z5VRAMinp2oOLJfFKCsCEgJFQenze6AGAH8rlJHYC0rh+OIv/xs5U98ME5Tf7EQKJGJvng4ZoNjPVxcgwOk0jDXmOEqW2vJhO3N4aKARrnlKdZfuKu91L7FQa7Gbq2asvrcO0IOA8YPhEhjkYSovVJPfdBR3K/19svI8kZWnStDUWkG6nACh97ljfN8WiKUKHFQVuK3R0czvwCya0YuZbhSeAgLpbf4qN+2EJgnHqKxEN4gft3Bj2CkV/EJx2BzTzMHK1nWbSaOQ5sE2QfE7uxSgbVHkehu9qPxFHvJg7is98e3MCNrd4Uvb8SgYx+8XPSTHW9bDkkOl2k0mfI8n0wpn09AUDFJWXoxu6B5XORR2C88qMw6cGK//9ZQmvDXA/JeY9+WrjmkRRrR9Hy6prNz6TqTqzdGKv5DpPz3/MtEUUr/R+qfIyVt1gdh0NY9/o6JevLx6d88eM2kRWoPHvs4/sP4wg6XS7JTaKvNdy/qiO1/ASwSU1yrBgAA</values>
@@ -1160,17 +1160,17 @@
         <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
         <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"58414dcc9364b210da4331697bba10c7","name":"plan","plan_signature":null}}</plan>
         <plan_id>05faf8449364b210da4331697bba109c</plan_id>
-        <snapshot>a02fde5493603610da4331697bba1022</snapshot>
+        <snapshot>8ec932b493e8b610da4331697bba1066</snapshot>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-07 18:17:38</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>58414dcc9364b210da4331697bba10c7</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-10-08 18:29:51</sys_updated_on>
+        <sys_updated_on>2025-10-10 10:58:52</sys_updated_on>
         <trigger display_value="">18414dcc9364b210da4331697bba10c5</trigger>
     </sys_flow_trigger_plan>
     <sys_flow_subflow_plan action="delete_multiple" query="plan_id=05faf8449364b210da4331697bba109c"/>

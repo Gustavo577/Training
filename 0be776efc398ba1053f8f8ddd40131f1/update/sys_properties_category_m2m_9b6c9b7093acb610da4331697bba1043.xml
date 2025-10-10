@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties_category_m2m">
+    <sys_properties_category_m2m action="INSERT_OR_UPDATE">
+        <category display_value="Training">e7ab13b093acb610da4331697bba1025</category>
+        <order>300</order>
+        <property display_value="x_1519575_traini_2.integration.apikey" name="x_1519575_traini_2.integration.apikey">680cd7b093acb610da4331697bba1002</property>
+        <sys_class_name>sys_properties_category_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-10 13:31:01</sys_created_on>
+        <sys_id>9b6c9b7093acb610da4331697bba1043</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>x_1519575_traini_2.integration.apikey.Training</sys_name>
+        <sys_package display_value="Training Gustavo" source="x_1519575_traini_2">0be776efc398ba1053f8f8ddd40131f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
+        <sys_update_name>sys_properties_category_m2m_9b6c9b7093acb610da4331697bba1043</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 13:46:31</sys_updated_on>
+    </sys_properties_category_m2m>
+</record_update>

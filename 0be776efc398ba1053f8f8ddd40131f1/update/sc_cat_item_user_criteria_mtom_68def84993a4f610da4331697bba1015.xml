@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_mtom">
+    <sc_cat_item_user_criteria_mtom action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Registration for training">6e41d08093a0b210da4331697bba109b</sc_cat_item>
+        <sys_class_name>sc_cat_item_user_criteria_mtom</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-10 20:40:56</sys_created_on>
+        <sys_id>68def84993a4f610da4331697bba1015</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Registration for training.Users</sys_name>
+        <sys_package display_value="Training Gustavo" source="x_1519575_traini_2">0be776efc398ba1053f8f8ddd40131f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
+        <sys_update_name>sc_cat_item_user_criteria_mtom_68def84993a4f610da4331697bba1015</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 20:40:56</sys_updated_on>
+        <user_criteria display_value="Users">50beb08993a4f610da4331697bba1073</user_criteria>
+    </sc_cat_item_user_criteria_mtom>
+</record_update>
