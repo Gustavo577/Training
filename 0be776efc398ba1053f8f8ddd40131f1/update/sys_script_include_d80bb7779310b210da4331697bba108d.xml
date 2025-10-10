@@ -40,20 +40,93 @@ ClassSchedulingUtils.prototype = Object.extendsObject(global.AbstractAjaxProcess
             }
         }
         return false;
-    }
+    },
 
+    checkDuplicateRegistration: function() {
+        var training_schedule = this.getParameter("sysparm_training_schedule");
+        var user = this.getParameter("sysparm_user");
+
+        var grEnroll = new GlideRecord("x_1519575_traini_2_enrollment");
+        grEnroll.addEncodedQuery("user=" + user + "^training_agenda=" + training_schedule);
+        grEnroll.query();
+
+        if (grEnroll.next()) {
+            return true;
+        } else {
+            return false;
+        }
+    },
+
+    checkMaxEnrolls: function() {
+        var course = this.getParameter("sysparm_course");
+        var user = this.getParameter("sysparm_user");
+
+        var grEnrollCount = new GlideAggregate('x_1519575_traini_2_enrollment');
+        grEnrollCount.addEncodedQuery("training_agenda.course=" + course + "^user=" + user);
+        grEnrollCount.query();
+        var count = grEnrollCount.getRowCount();
+
+        if (count >= 3) {
+            return true;
+        } else {
+            return false;
+        }
+    },
+
+    checkMaxSlots: function() {
+        var schedule_id = this.getParameter("sysparm_schedule");
+        var schedule_slot = null;
+
+        var grSchedule = new GlideRecord("x_1519575_traini_2_schedule");
+        grSchedule.addEncodedQuery("sys_idSTARTSWITH" + schedule_id);
+        grSchedule.query();
+
+        if (grSchedule.next()) {
+            schedule_slot = grSchedule.getValue("slot");
+        }
+
+        var grEnrollCount = new GlideAggregate('x_1519575_traini_2_enrollment');
+        grEnrollCount.addEncodedQuery("training_agenda=" + schedule_id + "^stateIN3,2");
+        grEnrollCount.query();
+        var count = grEnrollCount.getRowCount();
+
+        if (count >= schedule_slot) {
+            return true;
+        } else {
+            return false;
+        }
+    },
+
+    verifyInstructorCourse: function() {
+        var schedule_id = this.getParameter("sysparm_schedule");
+        var instructor = this.getParameter("sysparm_instructor");
+
+        var grSchedule = new GlideRecord("x_1519575_traini_2_schedule");
+        grSchedule.addEncodedQuery("sys_idSTARTSWITH" + schedule_id);
+        grSchedule.query();
+
+        if (grSchedule.next()) {
+            if (grSchedule.getValue("instructor") == instructor) {
+                return true;
+            } else {
+                return false;
+            }
+        } else {
+            return false;
+        }
+    }
 });]]></script>
         <sys_class_name>sys_script_include</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-07 13:13:14</sys_created_on>
         <sys_id>d80bb7779310b210da4331697bba108d</sys_id>
-        <sys_mod_count>15</sys_mod_count>
+        <sys_mod_count>22</sys_mod_count>
         <sys_name>ClassSchedulingUtils</sys_name>
         <sys_package display_value="Training Gustavo" source="x_1519575_traini_2">0be776efc398ba1053f8f8ddd40131f1</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="Training Gustavo">0be776efc398ba1053f8f8ddd40131f1</sys_scope>
         <sys_update_name>sys_script_include_d80bb7779310b210da4331697bba108d</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-10-08 03:19:27</sys_updated_on>
+        <sys_updated_on>2025-10-10 03:39:35</sys_updated_on>
     </sys_script_include>
 </record_update>

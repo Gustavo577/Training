@@ -10,7 +10,7 @@
             </choice>
         </element>
         <element label="Course" mandatory="true" max_length="32" name="course" reference="x_1519575_traini_2_courses" type="reference"/>
-        <element label="Training date" mandatory="true" max_length="40" name="training_date" type="glide_date"/>
+        <element display="true" label="Training date" mandatory="true" max_length="40" name="training_date" type="glide_date"/>
         <index name="index">
             <element name="course"/>
         </index>
